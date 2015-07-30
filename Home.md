@@ -1,8 +1,8 @@
 Welcome to the shimstarclient wiki!
 
-Menu
 
-[[Competences|Compétences]]
+Personnage :
+* [[Competences|Compétences]]
 
-Background
+Background :
 * [[Factions]]

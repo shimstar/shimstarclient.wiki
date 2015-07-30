@@ -1,4 +1,4 @@
-[[Menu||Home]]
+[[Home]]
 
 # Les Factions
 

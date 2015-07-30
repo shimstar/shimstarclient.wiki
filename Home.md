@@ -3,6 +3,7 @@ Welcome to the shimstarclient wiki!
 
 Personnage :
 * [[Competences|Compétences]]
+* [[Mort]]
 
 Background :
 * [[Factions]]

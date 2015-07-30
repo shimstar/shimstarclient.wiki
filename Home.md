@@ -6,9 +6,9 @@ Personnage :
 
 Background :
 * [[Factions]]
-* * [[Hishnak]]
-* * [[Empire]]
-* * [[Nyryan]]
+   * [[Hishnak]]
+* [[Empire]]
+* [[Nyryan]]
 * [[Religions]]
 * * [[Exodus]]
 * * [[Le culte Obscur]]

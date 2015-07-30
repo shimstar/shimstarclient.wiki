@@ -2,15 +2,15 @@
 
 # Le Commencement
 
-**yrdy**
 
-**Année -250 avant Exode Spatial: **
+
+**Année -250 avant Exode Spatial:**
 L'Homme vit sur une planète nommée Taëre. La science permet d'aller dans l'espace et de découvrir l'univers de Taërë.
 
-**Année -230 avant ES: **
+**Année -230 avant ES:**
 Les Taëriens construisent des stations spatiales permettant de puiser les ressources de certains gros asteroïds. Commence alors la Course Spatiale. Chaque nation investit l'espace dans le but de puiser les précieuses ressources indispensables à la science pour pousser plus loin la conquête spatiale.
 
-**Année -170 avant ES: **
+**Année -170 avant ES:**
 Certaines tensions naissent entre les différentes nations et dans l'espace certaines nations et entreprises privées (pirates)commencent à attaquer des stations afin de contrôler les ressources. La technologie permet désormais de créer des portails pour se déplacer plus loin dans l'espace. A ce jour aucune planète habitable n'a été découverte et les Taëriens sont obligés de continuer leur conquête spatiale à l'aide des stations.
 
 **Année -100 avant ES: **

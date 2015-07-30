@@ -6,3 +6,4 @@ Personnage :
 
 Background :
 * [[Factions]]
+* [[Religions]]

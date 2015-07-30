@@ -13,7 +13,7 @@ Les Taëriens construisent des stations spatiales permettant de puiser les resso
 **Année -170 avant ES:**
 Certaines tensions naissent entre les différentes nations et dans l'espace certaines nations et entreprises privées (pirates)commencent à attaquer des stations afin de contrôler les ressources. La technologie permet désormais de créer des portails pour se déplacer plus loin dans l'espace. A ce jour aucune planète habitable n'a été découverte et les Taëriens sont obligés de continuer leur conquête spatiale à l'aide des stations.
 
-**Année -100 avant ES: **
+**Année -100 avant ES:**
 Sur Taëre, comme dans l'espace, des conflits éclatent entre différentes nations.
 
 **Année -93 avant ES:**

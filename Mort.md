@@ -1,3 +1,5 @@
+[[Home]]
+
 # La Mort
 
 

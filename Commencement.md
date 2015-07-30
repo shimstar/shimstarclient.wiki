@@ -2,6 +2,7 @@
 
 # Le Commencement
 
+**yrdy**
 
 **Année -250 avant Exode Spatial: **
 L'Homme vit sur une planète nommée Taëre. La science permet d'aller dans l'espace et de découvrir l'univers de Taërë.

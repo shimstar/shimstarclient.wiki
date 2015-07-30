@@ -7,6 +7,10 @@ Personnage :
 * [[Reputations]]
 
 Background :
+* Histoire
+   * [[Commencement]]
+   * [[Exode]]
+
 * [[Factions]]
    * [[Hishnak]]
    * [[Empire]]

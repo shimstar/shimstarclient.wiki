@@ -15,4 +15,4 @@ Mais l'Empereur voyait la situation se compliquer, et toutes les ressources s'am
 
 Ce constat navra les plus fidèles, et les plus convaincus de la nécessité de retrouver une planète habitable, pour faire renaître la civilisation, plutôt que cette vie de nomade, qui n'était propice qu'à la survie, et non à l'Illumination.
 
-Le culte Impérial permit de sa force, au détriment de l'[[Exodus]] qui rassembla les partisans de l'Exode.
+Le culte Impérial permit de sa force, au détriment de l' [[Exodus]] qui rassembla les partisans de l'Exode.

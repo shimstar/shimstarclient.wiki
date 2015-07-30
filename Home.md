@@ -11,6 +11,7 @@ Background :
    * [[Hishnak]]
    * [[Empire]]
    * [[Nyryan]]
+   * [[Autonomes]]
 * [[Religions]]
    * [[Exodus]]
    * [[Le culte Obscur]]
